@@ -13,8 +13,8 @@ public class Student extends Person{
     }
 
     Student(String name, String gender, String bloodGrp, int age ,int rN, int noOfAssessments, int noOfAssignments){
-        IO.println("\nStudent derived class parameterized constructor called");
         super(name, gender, bloodGrp,age);
+        IO.println("\nStudent derived class parameterized constructor called");
         this.rollNumber = rN;
         this.noOfAssessments = noOfAssessments;
         this.noOfAssignments = noOfAssignments;
@@ -44,11 +44,13 @@ public class Student extends Person{
         this.noOfAssessments = noOfAssessments;
     }
 
-    void studentDetails(){
-        IO.println("\n Student Details : "
-                + "\n roll number : " + rollNumber
-                + "\n no of assessments   : " + noOfAssessments
-                + "\n no of assignments : " + noOfAssignments
-                + "age is : " + age);       //age is protected in base class
+    @Override
+    void displayDetails() {
+        super.displayDetails();
+        IO.println("\n Student Display Details : " +
+                "\n Roll number : " + rollNumber +
+                "\n no of assignments : " + noOfAssignments +
+                "\n no of assessments : " + noOfAssessments +
+                "\n age is : " + age);  //age is protected data member in base class
     }
 }

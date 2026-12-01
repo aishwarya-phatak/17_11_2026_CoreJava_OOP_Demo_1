@@ -33,7 +33,9 @@ public class Employee extends Person{
         return employeeSalary;
     }
 
-    void employeeDetails(){
+    @Override
+    void displayDetails() {
+        super.displayDetails();
         IO.println("\n Employee Details : "
                 + "\n employee id : " + employeeId
                 + "\n employee salary : " + employeeSalary

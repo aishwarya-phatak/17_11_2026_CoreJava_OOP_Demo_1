@@ -4,16 +4,19 @@ void main() {
     Person p1 = new Person();
     Person p2 = new Person("Siddhesh","Male","A+",20);
 
+    p1.displayDetails();
+    p2.displayDetails();
+
     Employee e1 = new Employee("Prajakta",
             "Female",
             "B+",
             20,
             12341,
             563423.23);
-    e1.employeeDetails();
+    e1.displayDetails();
 
     Employee e2 = new Employee();
-    e2.employeeDetails();
+    e2.displayDetails();
 
     Student s1 = new Student();
     Student s2 = new Student("Pooja",
@@ -24,6 +27,6 @@ void main() {
             4,
             5);
 
-    s1.studentDetails();
-    s2.studentDetails();
+    s1.displayDetails();
+    s2.displayDetails();
 }

@@ -55,11 +55,11 @@ public class Person {
         return age;
     }
 
-    void personDetails(){
+    void displayDetails(){
         IO.println("Person Details : " +
                 "\nname : " + name +
                 "\ngender : " + gender +
-                "\nblood group : " + bloodGroup +
-                "\nage : " + age);
+                "\nblood group : " + bloodGroup
+        );
     }
 }
